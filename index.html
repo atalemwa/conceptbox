@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>ConceptBox Environmental Intelligence & Technology </title>
+<style>
+*{
+    list-style-type:none;
+    text-decoration: none;
+    padding: 0;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+  .top-bar .info-left, .top-bar .info-right {
+    justify-content: center;
+    gap: 16px;
+  }
+}
+@media (max-width: 800px) {
+  .menu-icon { display: block; }
+  .nav-links {
+    position: fixed;
+    top: 78px;
+    left: -100%;
+    width: 80%;
+    flex-direction: column;
+    /* ... */
+  }
+  .nav-links.active { left: 0; }
+}
+@media (max-width: 768px) {
+  .container { padding: 0 20px; }
+  .hero-content h1 { font-size: 2.2rem; }
+  .section-title { font-size: 1.8rem; }
+}
+@media (max-width: 768px) {
+  .about-wrapper { flex-direction: column; }
+}
+@media (max-width: 768px) {
+  .product-grid { justify-content: center; }
+}
+
+/*top header*/
+.al{
+    display: flex;
+    justify-content: space-around;
+line-height:3rem;
+background-color: rgb(39 39 42 );
+color: white;
+font-size: 15px;
+}
+ 
+/*navbat&logo*/
+.header {
+     
+      backdrop-filter: blur(8px);
+     
+      top: 0;
+      z-index: 100;
+     
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px; 
+      padding-top:0.2rem ;
+    }
+    .logo {
+      font-size: 1.9em;
+     
+      
+      background:green;
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+       margin-left:3rem;
+    }
+    .nav-links {
+       
+      display: flex;
+      gap: 32px;
+    margin-right: 4rem;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color:black;
+      transition: 0.2s;
+font-size: 1.1rem;
+    }
+    .nav-links a:hover {
+    color:rgb(14, 144, 40);
+}
+/* Hero Section */
+   
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+      justify-content: space-between;
+    }
+   
+.container-a{
+
+display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    height:100vh;
+    width:100%;
+   justify-content:center;
+align-items:center;
+background-image: url("first\ image");
+background-repeat: no-repeat;
+background-size: cover;
+height:90vh;
+width:100%;
+}
+
+
+.ccc{
+   background-color: #1d1d1caf;
+align-items: center;
+justify-items: center;
+width: 200rem;
+height: 36rem;
+
+}
+h1{
+    font-size: 3rem;
+    font-weight: bold;
+   
+}
+
+.m{
+    width:550px;
+    height:100px;
+    font-size: 20px;
+}
+.kk{
+
+    margin-top:5rem ;
+}
+.kk h1{margin-left: 5rem;
+
+}
+ .cp-paragraph {
+      color: #4b5563;
+      margin-bottom: 2rem;
+      max-width: 48rem;
+    }
+    /* Feature Cards (Hydrometry, Environmental Monitoring, etc)*/
+    .cp-container{
+height: 75vh;
+    display: flex;
+   justify-items: center;
+    gap:2.5rem;
+    padding:8rem 7rem;
+}
+.h{
+    width: 30rem;
+    height: 60vh;
+    border: 0.1rem solid rgba(0, 0, 0, 0.18);
+   padding-top: 2rem;
+}
+.h:hover{
+    
+     border-color: #83cc16a4;
+      box-shadow: 0 20px 25px -12px rgba(0,0,0,0.1);
+}
+.e{
+  padding-top: 2rem;
+    width: 30rem;
+     height: 60vh;
+  border: 0.1rem solid rgba(0, 0, 0, 0.18);
+}
+.e:hover{
+      border-color: #83cc16a4;
+      box-shadow: 0 20px 25px -12px rgba(0,0,0,0.1);
+}
+.a{
+  padding-top: 2rem;
+    width: 30rem;
+     height: 60vh;
+  border: 0.1rem solid rgba(0, 0, 0, 0.18);
+}
+.a:hover{
+      border-color: #83cc16a4;
+      box-shadow: 0 20px 25px -12px rgba(0,0,0,0.1);
+}
+.c{
+  padding-top: 2rem;
+    width: 30rem;
+     height:60vh;
+border: 0.1rem solid rgba(0, 0, 0, 0.18);
+}
+.c:hover{
+      border-color: #83cc16a4;
+      box-shadow: 0 20px 15px -12px rgba(0,0,0,0.1);
+}
+ /* About Section (with image)*/
+.container-l{
+    display: flex;
+  background-color:rgba(0, 0, 0, 0.866);  
+  padding-top: 6rem;
+  
+  height: 90vh;
+  
+}
+.kl{ 
+width:70%;
+color: white;
+font-size: 1.2rem;
+margin-left: 8rem;
+padding-top: 6rem;
+
+}
+ .ab-im{
+    margin-right:4rem;
+    font-weight: 0;
+   }
+   .f{
+    background-color: rgba(90, 237, 17, 0.773);
+    width:6rem;
+    height: 3vh;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+   }
+   .f:hover{
+      background-color: rgb(24, 91, 3);
+   }
+  /*Our Services (detailed list with icons)*/
+.container-k{
+  padding-top: 6rem;
+  margin-left: 7rem;
+
+}
+.z{
+   background-color: rgb(54, 153, 4);
+    width:6rem;
+    height: 3vh;
+    padding: 1rem;
+    margin-left: 9rem;
+    
+}
+.z:hover{
+      background-color: rgb(36, 142, 4);
+   }
+  /* Product Catalog Section*/
+   .container-y{
+ background-color: #525a6518;
+ padding-top: 5rem;
+  height: 80vh;
+  margin-top: 4rem;
+   }
+   /*Product cards */
+   .products{
+     justify-content: center;
+    display:flex;
+    gap:2rem;
+    padding-top: 0.7rem;
+   margin-left: 5rem;
+   }
+   .s{ 
+    margin-left: 7.2rem;
+   }
+   .g{
+    
+    padding-top: 1rem;
+    height: 2rem;
+   }
+.r:hover{transform: scale(1.03);
+               transition: transform 0.5s ease;
+
+}   
+              /*footer*/
+   .container-d{
+    background-color: rgb(39 39 42);
+    display: flex;
+       padding-top: 6rem;
+       height: 50vh;
+       gap:10rem;
+       
+   }
+   
+   .l{
+    margin-left:7rem;
+ height:10vh;
+ width: 40vw;
+ tab-size: 4;
+     font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+font-feature-settings: normal;
+}
+.li a:hover{
+  color: rgb(77 124 15); 
+
+}
+.j{
+  display: flex;
+  justify-content: space-between;
+  height: 7vh;
+  background-color:  rgb(39 39 42);
+  color:white;
+  padding-top: 2rem;
+}
+hr{
+ 
+  margin-left: 7rem;
+  margin-right: 7rem;
+    border: 0.01rem solid #4b5563;
+}
+.p:hover{
+  color:rgb(77 124 15)
+
+}
+   
+</style>
+</head>
+<body>
+      <!-- Top bar: contact info (hidden on mobile, flex on md+) -->
+  <div class="al">
+
+       
+         <span>3rd Floor, Kamure House Plot 128 Old Kira Road, Bukoto. Kampala, Uganda</span>
+        
+
+    <span>info@conceptbox.co.ug</span>
+          
+
+
+ <span>  +256757209307 | +256779902070</span>    
+
+</div>
+</body>
+                
+ <header class="header">
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <img src="cb-logo2.png" width="70px" height="50px">
+        concept 
+        <span style="color:#151514;">Box</span></div>
+      <div class="nav-links">
+        <a href="index">Home</a>
+        <a href="About us">About Us</a>
+        <a href="Services">Services</a>
+        <a href=contact>Contact Us</a>
+      </div>
+    </div>
+  </div>
+</header>
+<section>
+  <header class="hero" >
+
+<div class="container-a">
+   <div class="ccc">
+
+<div class="m">
+
+</div>
+<div class="kk">
+<h1 style="color:white; font-weight: 1000;">
+
+ENVIRONMENT CONSERVATION WITH TECHNOLOGY
+</h1>
+</div>
+<br> 
+<div class="m">
+<center><p style="color:white; font-size:1.3rem;">We provide equipment and systems for monitoring the quality and quantity of surface and underground water in the region.</p>
+</center>
+</div>
+ <!-- Scroll down arrow -->
+        
+   </div>
+
+</div>
+
+
+</header>
+</section>
+<section>
+ <!-- Feature Cards (Hydrometry, Environmental Monitoring, etc) -->
+  <section class="cp">
+    <div class="cp-container">
+      
+        <!-- Card 1 -->
+        <div class="h" >
+          <div class="icon"></div>
+         <center><h3>Hydrometry</h3></center>
+         <br>
+          <p >We measure & analyze water aspects in natural environments, enabling smarter management of rivers, lakes, and groundwater resources.</p>
+        </div>
+         <!-- Card 2 -->
+        <div class="e" >
+            <div class="icon" >
+
+            </div>
+          <center><h3>Environmental Monitoring</h3></center>
+          <br>
+          <p>Advanced solutions for real-time environmental data, helping industries stay compliant and protect ecosystems sustainably.</p></center>
+        </div>
+         <!-- Card 3 -->
+        <div class="a" >
+         <div class="icon" >
+
+            </div>
+          <center><h3 >Automated Weather Stations</h3></center>
+          <br>
+          <p >High-precision AWS for climate monitoring, agriculture, and early warning systems — tailored to East African terrain.</p>
+        </div>
+         <!-- Card 4 -->
+        <div class="c">
+            <div class="icon" >
+
+            </div>
+
+          <center><h3>Call Center Setup</h3></center>
+          <Br>
+          <p>Modern call center configuration, VoIP & unified communications to boost customer engagement and operational efficiency.</p>
+        </div>
+      
+    </div>
+  </section>
+ <!-- About Section (with image) -->
+  <section >
+    <div class="container-l">
+      <div class="kl">
+        <h2 >ABOUT US</h2>
+        <br>
+        <p class="C">Our team of experts have extensive knowledge and experience in the latest technologies, ensuring cutting-edge solutions. We take a collaborative approach, working closely with clients to understand objectives and develop tailor-made solutions for hydrometry, environmental monitoring, telemetry, and networking.</p>
+       <br>
+       <div class="f">
+        <a href="#services" style="color:white;"><center>Read More </center></a>
+    </div>  
+    </div>
+      <div class="ab-im">
+        <img src="about image" height="450vh" >
+      </div>
+    </div>
+  </section>
+ <!-- Our Services (detailed list with icons) -->
+  <section id="services" class="cp-section">
+    <div class="container-k">
+      <div class="cp-heading-1" style="font-size:2rem;font-weight: 700;">Our Services</div>
+      <br>
+      <p class="cp-paragraph">We have the knowledge and tools to create specialized solutions — real-time remote monitoring, bathymetry, environmental intelligence, telecommunication, and network infrastructure.</p>
+      
+      <div></div>   
+          <div><h4 style="font-size: 1.1rem;color: #121314d9;">Telemetry</h4><p>Real-time remote data acquisition and analysis for water, weather, and industrial parameters.</p></div>
+             <br> 
+          <div>
+          <div></div>
+          <div><h4  style="font-size: 1.1rem;color: #121314d9;">Bathymetry</h4><p>Precise depth mapping of lakes, rivers, and reservoirs for dredging, navigation, and construction projects.</p></div>
+        </div>
+        <br>
+        <div>
+          <div></div>
+          <div>
+            <h4  style="font-size: 1.1rem;color: #121314d9;">Environmental Monitoring</h4><p>Compliance-focused monitoring of air, water, and soil quality with instant alerts and dashboards.</p></div>
+        </div>
+        <br>
+        <div>
+                    <div></div>
+          <div><h4  style="font-size: 1.1rem;color: #121314d9;">Automated Weather Stations</h4><p >Solar-powered AWS with cellular/ satellite telemetry for meteorology and climate research.</p></div>
+        </div>
+        <br>
+        <div >
+          <div></div>
+          <div><h4  style="font-size: 1.1rem;color: #121314d9;">Call Center & VoIP</h4><p >End-to-end setup of cloud-based call centers, IVR, and CRM integration for seamless CX.</p></div>
+        </div>
+        <br>
+        <div>
+          <div ></div>
+          <div><h4  style="font-size: 1.1rem;color:  #121314d9;">Network Equipment</h4>
+            <p>Supply and configuration of enterprise switches, routers, access points, and fiber solutions.</p></div>
+        </div>
+        
+      </div>
+      <br>
+      <div class="z" ><a href="#products" style="color: white; font-weight: 600;">Go to Service</a> </div>
+  </section>
+  
+  <!-- Product Catalog Section -->
+  <section id="products">
+    <div class="container-y">
+      <div class="s">
+      <div style="font-size: 2rem; font-weight: 600; color: #151514de;">Product Catalog</div>
+      <br>
+      <p style="font-size: 1.2rem;">Discover our selection of cutting-edge technological devices that are intended to simplify, improve, and enhance your daily activities.Our items are sourced from top producers and are certain to fulfill the highest standards of quality.</p>
+      </div>
+      <br>
+      
+      <!-- Product cards -->
+      <div class="products">
+        <div>
+          <div class="r"><img src="outdoor-access-points.jpg" alt="Outdoor Access Points" loading="lazy" width="210px" height="230vh"></div>
+          <div class="g" style="background-color: rgb(77 124 15);"><h4 style="margin-left: 0.4rem; color:white; font-size: 1.2rem;">Outdoor Access Points</h4></div>
+        </div>
+        <div>
+          <div class="r"><img  src="routers.jpg" alt="Routers" loading="lazy"  width="210px" height="230vh"></div>
+          <div  class="g" style="background-color: rgb(77 124 15);"><h4 style="margin-left: 2rem; color:white; font-size: 1.2rem;">Routers</h4></div>
+        </div>
+        <div>
+          <div class="r"><img  src="network-switches.jpg" alt="Network Switches" loading="lazy"  width="210px" height="230vh"></div>
+          <div class="g" style="background-color:rgb(77 124 15)"><h4 style="margin-left: 0.4rem; color:white; font-size: 1.2rem;">Network Switches</h4></div>
+        </div>
+        <div >
+          <div class="r"><img src="transceivers.jpg" alt="Transceivers" loading="lazy" width="210px" height="230vh"></div>
+          <div class="g"  style="background-color: rgb(77 124 15);"><h4 style="margin-left: 1rem; color:white; font-size: 1.2rem;">Transceivers</h4></div>
+        </div>
+        <div>
+          <div class="r"><img src="indoor-access-points.jpg" alt="Indoor Access Points" loading="lazy" width="210px" height="230vh"></div>
+          <div class="g" style="background-color: rgb(77 124 15);"><h4 style="margin-left: 1rem; color:white; font-size: 1.2rem;">Indoor Access Points</h4></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ <!-- Footer / Contact -->;
+  <div id="contact" >
+    <div class="container-d" >
+  
+        <div class="l">
+          <div ><span style="color:white; font-size: 2rem;" >Concept</span> <span style="color: rgb(138, 230, 18); font-size: 2rem;"> Box</span>
+      
+            <p style="color:white; margin-top: 1rem;">Our team consists of experienced Hydrologists, Application and Database developers, and network administrators. At Concept Box limited, we use creative ideas, cutting-edge technologies and proven methodologies to meet our highly valued clients' needs.</p>
+       <div style="margin-top: 1.2rem;">
+            <i class="fab fa-twitter" style="font-size: 1.6rem; margin-right: 12px; color:white;"></i><a href="#" aria-label="Twitter" class="hover:text-lime-400 transition"></a>
+            <i class="fab fa-facebook" style="font-size: 1.6rem; margin-right: 12px; color:white;"></i><a href="#" aria-label="Facebook" class="hover:text-lime-400 transition"></a>
+           
+          </div>
+        
+        </div>
+        </div>
+        <div style="color:white; font-size: 1.1rem;"><h5>Quick Links</h5><br>
+          <ul ><li ><a href="#home" style="color: white; ">Home</a>
+          </li> <br><li><a href="#about" style="color: white;">About Us</a></li> <br><li><a href="#services" style="color: white;">Services</a></li> <br><li><a href="#products" style="color: white;">Products</a></li></ul></div>
+        <div style="color:white; font-size: 1.2rem;width: 15vw;"><h5>Contact Info</h5>
+          <br>
+          <ul>
+            <li><span>3rd Floor, Kamure House Plot 128 Old Kira Road, Bukoto. Kampala, Uganda</span></li>
+            <br>
+            <li><span>+256 757209307</span></li>
+             <br>
+             <li><span>info@conceptbox.co.ug</span></li>
+            </ul>
+          </div>
+      
+      </div>
+      <div style="background-color: rgb(39 39 42)">
+      <hr >
+      </div>
+      <div class="j">
+       
+        <div style="margin-left: 7rem; font-size: 1.2rem;">
+        &copy ConceptBox 2026  
+        </div>
+        <div style="margin-right: 7rem; font-size: 1.2rem;">
+ All rights reserved
+        </div>
+        
+      </div>
+    </div>
+  </footer>
+
+
+
+
+    
+</body>
+</html>
